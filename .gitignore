@@ -1,0 +1,5 @@
+*.png
+*.jpeg
+chisato*
+!kitty.jpg
+.DS_Store
