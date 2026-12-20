@@ -138,7 +138,7 @@ button:focus-visible { outline: 3px dashed #29adff; outline-offset: 3px; }
     display: grid;
     grid-template-columns: minmax(0, 360px) auto;
     grid-template-areas: "title stage" "how stage" "foot stage";
-    grid-template-rows: auto auto 1fr;
+    grid-template-rows: 1fr auto 1fr;
     justify-content: center;
     align-content: center;
     column-gap: clamp(16px, 4vw, 56px);
