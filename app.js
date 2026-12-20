@@ -221,7 +221,7 @@ function girl(t) {
    [8, 9], [9, 9]].forEach(([c, r]) => gp(c, r));
   // little party hat
   const HAT = ["...Y...", "..PPP..", "..PYP..", ".PPPPP.", ".PYPYP.", "PPPPPPP"];
-  sprite(HAT, { P: P.pink, Y: P.yellow }, x + 20, y - 10, 1);
+  sprite(HAT, { P: P.pink, Y: P.yellow }, x + 10, y - 11, 2);
 }
 
 function flames(t) {
@@ -231,8 +231,7 @@ function flames(t) {
     if (!lit[i]) return;
     const fl = flick[i];
     if (!reduce && t > fl.next) { fl.f = Math.floor(Math.random() * 3); fl.next = t + 90 + Math.random() * 160; }
-    g.globalAlpha = 0.16; px(cx - 3, 62, 10, 13, P.yellow);
-    g.globalAlpha = 0.1; px(cx - 5, 60, 14, 17, P.yellow);
+    g.globalAlpha = 0.18; px(cx - 1, 63, 6, 10, P.yellow); px(cx - 2, 65, 8, 6, P.yellow);
     g.globalAlpha = 1;
     sprite(FLAME[fl.f], FLAME_MAP, cx, 65, 1);
   });
